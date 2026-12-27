@@ -1,0 +1,97 @@
+#-----------------------------------------------------------
+# xsim v2025.2 (64-bit)
+# SW Build 6299465 on Fri Nov 14 19:35:11 GMT 2025
+# IP Build 6300035 on Fri Nov 14 10:48:45 MST 2025
+# SharedData Build 6298862 on Thu Nov 13 04:50:51 MST 2025
+# Start of session at: Sun Dec 27 19:07:21 2026
+# Process ID         : 29072
+# Current directory  : C:/Users/mniha/OneDrive/EXPERIMENTS/04_ARCHIVE/STUDY_SEM_5/study_sem_5/micro projects of sem 5/HVL/quantum_tunneling_project/reports/fixed_r4
+# Command line       : xsim.exe -log C:\Users\mniha\OneDrive\EXPERIMENTS\04_ARCHIVE\STUDY_SEM_5\study_sem_5\micro projects of sem 5\HVL\quantum_tunneling_project\reports\fixed_r4\xsim.log -mode tcl -source {xsim.dir/qt_fixed_r4_sim/xsim_script.tcl}
+# Log file           : C:/Users/mniha/OneDrive/EXPERIMENTS/04_ARCHIVE/STUDY_SEM_5/study_sem_5/micro projects of sem 5/HVL/quantum_tunneling_project/reports/fixed_r4/xsim.log
+# Journal file       : C:/Users/mniha/OneDrive/EXPERIMENTS/04_ARCHIVE/STUDY_SEM_5/study_sem_5/micro projects of sem 5/HVL/quantum_tunneling_project/reports/fixed_r4\xsim.jou
+# Running On         : Nihar
+# Platform           : Windows Server 2016 or Windows 10
+# Operating System   : 26200
+# Processor Detail   : 12th Gen Intel(R) Core(TM) i5-12500H
+# CPU Frequency      : 3110 MHz
+# CPU Physical cores : 12
+# CPU Logical cores  : 16
+# Host memory        : 16855 MB
+# Swap memory        : 25769 MB
+# Total Virtual      : 42625 MB
+# Available Virtual  : 19153 MB
+#-----------------------------------------------------------
+source xsim.dir/qt_fixed_r4_sim/xsim_script.tcl
+# xsim {qt_fixed_r4_sim} -autoloadwcfg -runall
+Time resolution is 1 ps
+run -all
+------------------------------------------------------------------------------------------
+Starting SystemVerilog OOP Verification for Quantum Tunneling Accelerator...
+Simulation Snapshot: AMD Xilinx Vivado XSim / SystemVerilog IEEE Std 1800-2017
+Number of Randomized Transactions to Evaluate: 100
+------------------------------------------------------------------------------------------
+WARNING: File: C:/Users/mniha/OneDrive/EXPERIMENTS/04_ARCHIVE/STUDY_SEM_5/study_sem_5/micro projects of sem 5/HVL/quantum_tunneling_project/tb/quantum_tunnel_test.sv Line: 149 : randomize failed to meet constraint.
+Randomization failed for bound_pkt
+WARNING: File: C:/Users/mniha/OneDrive/EXPERIMENTS/04_ARCHIVE/STUDY_SEM_5/study_sem_5/micro projects of sem 5/HVL/quantum_tunneling_project/tb/quantum_tunnel_test.sv Line: 145 : randomize failed to meet constraint.
+Randomization failed for inv_pkt
+WARNING: File: C:/Users/mniha/OneDrive/EXPERIMENTS/04_ARCHIVE/STUDY_SEM_5/study_sem_5/micro projects of sem 5/HVL/quantum_tunneling_project/tb/quantum_tunnel_test.sv Line: 145 : randomize failed to meet constraint.
+Randomization failed for inv_pkt
+WARNING: File: C:/Users/mniha/OneDrive/EXPERIMENTS/04_ARCHIVE/STUDY_SEM_5/study_sem_5/micro projects of sem 5/HVL/quantum_tunneling_project/tb/quantum_tunnel_test.sv Line: 149 : randomize failed to meet constraint.
+Randomization failed for bound_pkt
+WARNING: File: C:/Users/mniha/OneDrive/EXPERIMENTS/04_ARCHIVE/STUDY_SEM_5/study_sem_5/micro projects of sem 5/HVL/quantum_tunneling_project/tb/quantum_tunnel_test.sv Line: 149 : randomize failed to meet constraint.
+Randomization failed for bound_pkt
+WARNING: File: C:/Users/mniha/OneDrive/EXPERIMENTS/04_ARCHIVE/STUDY_SEM_5/study_sem_5/micro projects of sem 5/HVL/quantum_tunneling_project/tb/quantum_tunnel_test.sv Line: 145 : randomize failed to meet constraint.
+Randomization failed for inv_pkt
+WARNING: File: C:/Users/mniha/OneDrive/EXPERIMENTS/04_ARCHIVE/STUDY_SEM_5/study_sem_5/micro projects of sem 5/HVL/quantum_tunneling_project/tb/quantum_tunnel_test.sv Line: 145 : randomize failed to meet constraint.
+Randomization failed for inv_pkt
+WARNING: File: C:/Users/mniha/OneDrive/EXPERIMENTS/04_ARCHIVE/STUDY_SEM_5/study_sem_5/micro projects of sem 5/HVL/quantum_tunneling_project/tb/quantum_tunnel_test.sv Line: 145 : randomize failed to meet constraint.
+Randomization failed for inv_pkt
+WARNING: File: C:/Users/mniha/OneDrive/EXPERIMENTS/04_ARCHIVE/STUDY_SEM_5/study_sem_5/micro projects of sem 5/HVL/quantum_tunneling_project/tb/quantum_tunnel_test.sv Line: 145 : randomize failed to meet constraint.
+Randomization failed for inv_pkt
+WARNING: File: C:/Users/mniha/OneDrive/EXPERIMENTS/04_ARCHIVE/STUDY_SEM_5/study_sem_5/micro projects of sem 5/HVL/quantum_tunneling_project/tb/quantum_tunnel_test.sv Line: 145 : randomize failed to meet constraint.
+Randomization failed for inv_pkt
+WARNING: File: C:/Users/mniha/OneDrive/EXPERIMENTS/04_ARCHIVE/STUDY_SEM_5/study_sem_5/micro projects of sem 5/HVL/quantum_tunneling_project/tb/quantum_tunnel_test.sv Line: 145 : randomize failed to meet constraint.
+Randomization failed for inv_pkt
+WARNING: File: C:/Users/mniha/OneDrive/EXPERIMENTS/04_ARCHIVE/STUDY_SEM_5/study_sem_5/micro projects of sem 5/HVL/quantum_tunneling_project/tb/quantum_tunnel_test.sv Line: 149 : randomize failed to meet constraint.
+Randomization failed for bound_pkt
+WARNING: File: C:/Users/mniha/OneDrive/EXPERIMENTS/04_ARCHIVE/STUDY_SEM_5/study_sem_5/micro projects of sem 5/HVL/quantum_tunneling_project/tb/quantum_tunnel_test.sv Line: 145 : randomize failed to meet constraint.
+Randomization failed for inv_pkt
+[TC #01 PASS] Type= THICK_BARRIER | V0=57.43eV E=48.55eV | Action=ERROR_TRAPPED (err=1, status=0x4)
+[TC #02 PASS] Type=       NOMINAL | In: V0=4.42eV E=4.19eV a=1.38nm mr=1.00 | Ref=0.00105 RTL=0.00107 | Err=0.00002
+[TC #03 PASS] Type= THICK_BARRIER | In: V0=5.07eV E=4.62eV a=1.95nm mr=1.00 | Ref=0.00000 RTL=0.00000 | Err=0.00000
+[TC #04 PASS] Type= THICK_BARRIER | In: V0=3.54eV E=1.39eV a=2.15nm mr=1.00 | Ref=0.00000 RTL=0.00000 | Err=0.00000
+[TC #05 PASS] Type=INVALID_ENERGY | V0=133.04eV E=197.21eV | Action=ERROR_TRAPPED (err=1, status=0x1)
+[TC #06 PASS] Type=       NOMINAL | In: V0=3.17eV E=0.39eV a=0.89nm mr=0.12 | Ref=0.00501 RTL=0.00510 | Err=0.00008
+[TC #07 PASS] Type=  THIN_BARRIER | In: V0=2.46eV E=2.29eV a=0.52nm mr=0.07 | Ref=0.56020 RTL=0.54852 | Err=0.01168
+[TC #08 PASS] Type=  THIN_BARRIER | In: V0=1.37eV E=0.97eV a=0.36nm mr=1.00 | Ref=0.09541 RTL=0.09412 | Err=0.00129
+[TC #09 PASS] Type= THICK_BARRIER | In: V0=2.40eV E=1.25eV a=2.36nm mr=0.40 | Ref=0.00000 RTL=0.00000 | Err=0.00000
+[TC #10 PASS] Type=  THIN_BARRIER | In: V0=3.71eV E=1.42eV a=0.58nm mr=0.50 | Ref=0.00169 RTL=0.00172 | Err=0.00004
+[TC #11 PASS] Type=  THIN_BARRIER | In: V0=5.53eV E=5.36eV a=0.41nm mr=0.26 | Ref=0.40950 RTL=0.41904 | Err=0.00954
+[TC #12 PASS] Type= THICK_BARRIER | In: V0=5.54eV E=3.30eV a=1.89nm mr=0.40 | Ref=0.00000 RTL=0.00000 | Err=0.00000
+
+==========================================================================================
+  QUANTUM TUNNELING ACCELERATOR - VERIFICATION & NUMERICAL ACCURACY SUMMARY
+==========================================================================================
+  Testcase Distribution Breakdown :
+    Nominal Tunneling Scenarios       : 19
+    Thin Barrier High-Transmission    : 38
+    Thick Barrier Deep-Tunneling      : 37
+    Invalid Energy Negative Tests     : 6
+    Boundary & Extreme Physical Cases : 0
+------------------------------------------------------------------------------------------
+  Numerical Error Evaluation (vs. Double-Precision Floating-Point Model) :
+    Permitted Tolerance (Epsilon)     : 0.0250 (2.50% full-scale)
+    Maximum Absolute Error (e_max)    : 0.01776
+    Mean Absolute Error (e_mean)      : 0.00169
+------------------------------------------------------------------------------------------
+  FINAL VERIFICATION SCOREBOARD RESULTS :
+    TOTAL TESTCASES EVALUATED         : 100
+    TESTCASES PASSED                  : 100
+    TESTCASES FAILED                  : 0
+==========================================================================================
+Verification Complete. $finish called at time : 14425000
+$finish called at time : 14425 ns : File "C:/Users/mniha/OneDrive/EXPERIMENTS/04_ARCHIVE/STUDY_SEM_5/study_sem_5/micro projects of sem 5/HVL/quantum_tunneling_project/tb/quantum_tunnel_tb.sv" Line 107
+run: Time (s): cpu = 00:00:00 ; elapsed = 00:01:00 . Memory (MB): peak = 227.742 ; gain = 0.000
+exit
+INFO: xsimkernel Simulation Memory Usage: 17904 KB (Peak: 17904 KB), Simulation CPU Usage: 59046 ms
+INFO: [Common 17-206] Exiting xsim at Sun Dec 27 19:08:25 2026...
