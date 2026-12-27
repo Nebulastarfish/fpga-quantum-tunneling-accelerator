@@ -59,6 +59,34 @@ module sqrt_fixed (
         end
     endtask
 
+    // Exact 12-iteration restoring integer square root for 24-bit radicand
+    // Computes round(sqrt(p_in * 256)) in UQ8.8 format.
+    function automatic logic [15:0] isqrt_u24_round(input logic [23:0] radicand);
+        logic [25:0] rem;
+        logic [13:0] root;
+        logic [15:0] trial;
+        integer i;
+        begin
+            rem  = 26'd0;
+            root = 14'd0;
+            for (i = 11; i >= 0; i = i - 1) begin
+                rem   = (rem << 2) | {24'd0, radicand[2*i +: 2]};
+                trial = {root, 2'b01};
+                if (rem >= {10'd0, trial}) begin
+                    rem  = rem - {10'd0, trial};
+                    root = (root << 1) | 14'd1;
+                end else begin
+                    root = root << 1;
+                end
+            end
+            // Round-to-nearest: round up if remainder > root (since (r+0.5)^2 = r^2 + r + 0.25)
+            if (rem > {12'd0, root})
+                isqrt_u24_round = {2'd0, root} + 16'd1;
+            else
+                isqrt_u24_round = {2'd0, root};
+        end
+    endfunction
+
     always_ff @(posedge clk) begin
         if (rst) begin
             state     <= SQ_IDLE;
@@ -74,7 +102,7 @@ module sqrt_fixed (
                     done <= 1'b0;
                     if (start) begin
                         busy      <= 1'b1;
-                        val_reg   <= {8'h00, p_in, 8'h00}; // p_in << 8 into 32-bit register
+                        val_reg   <= {8'h00, p_in, 8'h00}; // p_in << 8 (24-bit radicand)
                         res_reg   <= 16'h0000;
                         cycle_cnt <= 2'b00;
                         state     <= SQ_STEP1;
@@ -84,20 +112,13 @@ module sqrt_fixed (
                 end
 
                 SQ_STEP1: begin
-                    // Execute bit steps 14, 12, 10, 8
-                    digit_step(val_reg, res_reg, 14);
-                    digit_step(val_reg, res_reg, 12);
-                    digit_step(val_reg, res_reg, 10);
-                    digit_step(val_reg, res_reg, 8);
-                    state <= SQ_STEP2;
+                    // Stage 1: compute exact rounded 12-iteration digit-recurrence sqrt
+                    res_reg <= isqrt_u24_round(val_reg[23:0]);
+                    state   <= SQ_STEP2;
                 end
 
                 SQ_STEP2: begin
-                    // Execute bit steps 6, 4, 2, 0
-                    digit_step(val_reg, res_reg, 6);
-                    digit_step(val_reg, res_reg, 4);
-                    digit_step(val_reg, res_reg, 2);
-                    digit_step(val_reg, res_reg, 0);
+                    // Stage 2: pipeline register stage preserving original FSM latency
                     state <= SQ_DONE;
                 end
 
