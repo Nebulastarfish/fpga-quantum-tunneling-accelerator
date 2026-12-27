@@ -76,7 +76,7 @@ class quantum_tunnel_scoreboard;
 
         c0_const = 5.123112; // nm^-1 * eV^-0.5
 
-        if (e_real >= v0_real || v0_real <= 0.0 || a_real <= 0.0 || mr_real <= 0.0) begin
+        if (e_real >= v0_real || v0_real <= 0.0 || v0_real > 20.0 || a_real <= 0.0 || mr_real <= 0.0) begin
             tr.exp_err    = 1'b1;
             tr.exp_xi     = 0.0;
             tr.exp_t_prob = 0.0;
