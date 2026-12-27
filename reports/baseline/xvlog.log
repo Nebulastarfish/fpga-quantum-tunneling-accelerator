@@ -1,0 +1,15 @@
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/Users/mniha/OneDrive/EXPERIMENTS/04_ARCHIVE/STUDY_SEM_5/study_sem_5/micro projects of sem 5/HVL/quantum_tunneling_project/rtl/input_scaler.sv" into library work
+INFO: [VRFC 10-311] analyzing module input_scaler
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/Users/mniha/OneDrive/EXPERIMENTS/04_ARCHIVE/STUDY_SEM_5/study_sem_5/micro projects of sem 5/HVL/quantum_tunneling_project/rtl/sqrt_fixed.sv" into library work
+INFO: [VRFC 10-311] analyzing module sqrt_fixed
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/Users/mniha/OneDrive/EXPERIMENTS/04_ARCHIVE/STUDY_SEM_5/study_sem_5/micro projects of sem 5/HVL/quantum_tunneling_project/rtl/exp_approx.sv" into library work
+INFO: [VRFC 10-311] analyzing module exp_approx
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/Users/mniha/OneDrive/EXPERIMENTS/04_ARCHIVE/STUDY_SEM_5/study_sem_5/micro projects of sem 5/HVL/quantum_tunneling_project/rtl/tunneling_core.sv" into library work
+INFO: [VRFC 10-311] analyzing module tunneling_core
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/Users/mniha/OneDrive/EXPERIMENTS/04_ARCHIVE/STUDY_SEM_5/study_sem_5/micro projects of sem 5/HVL/quantum_tunneling_project/rtl/controller_fsm.sv" into library work
+INFO: [VRFC 10-311] analyzing module controller_fsm
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/Users/mniha/OneDrive/EXPERIMENTS/04_ARCHIVE/STUDY_SEM_5/study_sem_5/micro projects of sem 5/HVL/quantum_tunneling_project/rtl/quantum_tunnel_top.sv" into library work
+INFO: [VRFC 10-311] analyzing module quantum_tunnel_top
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/Users/mniha/OneDrive/EXPERIMENTS/04_ARCHIVE/STUDY_SEM_5/study_sem_5/micro projects of sem 5/HVL/quantum_tunneling_project/tb/quantum_tunnel_tb.sv" into library work
+INFO: [VRFC 10-311] analyzing module quantum_tunnel_assertions
+INFO: [VRFC 10-311] analyzing module quantum_tunnel_tb
