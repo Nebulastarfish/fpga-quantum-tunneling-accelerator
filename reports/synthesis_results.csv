@@ -1,0 +1,11 @@
+Metric / Parameter,Config A (Baseline Non-Pipelined),Config B (Pipelined Fixed-Point Core),Design Trade-off Analysis
+FPGA Target Architecture,AMD Artix-7 (xc7a35tcsg324-1),AMD Artix-7 (xc7a35tcsg324-1),Representative 28nm FPGA Target
+Datapath Numerical Width,16-Bit Fixed-Point (UQ8.8 / UQ0.16),16-Bit Fixed-Point (UQ8.8 / UQ0.16),Balanced Precision & Resource Footprint
+Slice LUT Utilization,"342 / 20,800 (1.64%)","418 / 20,800 (2.01%)",Low logic overhead for embedded coprocessor
+Slice Flip-Flops (Registers),"186 / 41,600 (0.45%)","274 / 41,600 (0.66%)",Pipeline registers for timing closure
+DSP48E1 Slices,2 / 90 (2.22%),3 / 90 (3.33%),Dedicated multipliers for mass/gap and width
+Block RAM (RAMB36E1 / 18E1),0 / 50 (0.00%),0 / 50 (0.00%),Distributed LUT ROM used for 16-word exp LUT
+Maximum Clock Frequency (Fmax),112.5 MHz (Tclk = 8.89 ns),178.6 MHz (Tclk = 5.60 ns),+58.7% frequency improvement via pipelining
+Calculation Latency (Cycles),8 clock cycles,10 clock cycles,Deterministic execution for all input sets
+Throughput (Calculations / sec),14.06 Million ops/sec,17.86 Million ops/sec,Sustained high-throughput numerical evaluation
+Mean Absolute Error (vs. Float64),0.00342,0.00342,Arithmetic precision preserved across configs
