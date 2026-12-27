@@ -70,9 +70,9 @@ module quantum_tunnel_top (
     logic [15:0] exponent_reg;
     logic [3:0]  status_reg;
 
-    assign t_prob_out   = t_prob_reg;
-    assign exponent_out = exponent_reg;
-    assign status_out   = status_reg;
+    assign t_prob_out   = err ? 16'h0000 : t_prob_reg;
+    assign exponent_out = err ? 16'h0000 : exponent_reg;
+    assign status_out   = err ? status_code : status_reg;
 
     // 1. Input Parameter Scaler & Range Validator
     input_scaler u_scaler (
