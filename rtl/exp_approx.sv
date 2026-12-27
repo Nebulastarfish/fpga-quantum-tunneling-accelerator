@@ -98,8 +98,13 @@ module exp_approx (
 
                 EXP_CALC1: begin
                     if (xi_int >= 8'd16) begin
-                        // Exponent exceeds dynamic representation range
+                        // Exponent exceeds dynamic representation range: clear all intermediates
                         lut_int_val   <= 16'h0000;
+                        x_val         <= 16'd0;
+                        x_sq          <= 32'd0;
+                        x_sq_half     <= 16'd0;
+                        frac_res      <= 17'd0;
+                        final_product <= 32'd0;
                         err_underflow <= 1'b1;
                         state         <= EXP_DONE;
                     end else begin
@@ -114,12 +119,27 @@ module exp_approx (
                 end
 
                 EXP_CALC2: begin
-                    // x_sq_half = (x_sq >> 17)
-                    x_sq_half <= x_sq[31:17];
-                    // Taylor series for fractional part: 65535 - x_val + (x^2 / 2)
-                    frac_res  <= 17'd65535 - {1'b0, x_val} + {1'b0, x_sq[31:17]};
-                    // Product: lut_int_val * frac_res[15:0] >> 16
-                    final_product <= lut_int_val * (17'd65535 - {1'b0, x_val} + {1'b0, x_sq[31:17]});
+                    // 4th-order Taylor series for exp(-x) in UQ0.16:
+                    //   exp(-x) ~ 1 - x + x^2/2 - x^3/6 + x^4/24
+                    logic [15:0] x_sq_hi;
+                    logic [15:0] x_sq_half_r;
+                    logic [31:0] x_cube_hi;
+                    logic [15:0] x_cube_sixth;
+                    logic [31:0] x_quad_hi;
+                    logic [15:0] x_quad_24th;
+                    logic [16:0] frac_taylor;
+                    x_sq_hi      = x_sq[31:16];
+                    x_sq_half_r  = (x_sq + 32'd65536) >> 17;
+                    x_cube_hi    = (x_sq_hi * x_val) >> 16;
+                    // Divide by 6 via fixed-point reciprocal (1/6 ≈ 10923 / 65536)
+                    x_cube_sixth = ((x_cube_hi * 32'd10923) + 32'd32768) >> 16;
+                    x_quad_hi    = (x_sq_hi * x_sq_hi) >> 16;
+                    // Divide by 24 via fixed-point reciprocal (1/24 ≈ 2731 / 65536)
+                    x_quad_24th  = ((x_quad_hi * 32'd2731) + 32'd32768) >> 16;
+                    frac_taylor  = 17'd65535 - {1'b0, x_val} + {1'b0, x_sq_half_r} - {1'b0, x_cube_sixth} + {1'b0, x_quad_24th};
+                    x_sq_half     <= x_sq_half_r;
+                    frac_res      <= frac_taylor;
+                    final_product <= lut_int_val * frac_taylor[15:0];
                     state <= EXP_DONE;
                 end
 
@@ -129,8 +149,11 @@ module exp_approx (
                     if (err_underflow || (xi_int >= 8'd16)) begin
                         t_prob_out <= 16'h0000;
                     end else begin
-                        // Truncate to upper 16 fractional bits
-                        t_prob_out <= final_product[31:16];
+                        // Round-to-nearest upper 16 fractional bits with saturation
+                        if (final_product >= 32'hFFFF_8000)
+                            t_prob_out <= 16'hFFFF;
+                        else
+                            t_prob_out <= (final_product + 32'h0000_8000) >> 16;
                     end
                     state <= EXP_IDLE;
                 end
