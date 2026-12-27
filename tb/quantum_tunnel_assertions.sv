@@ -29,10 +29,10 @@ module quantum_tunnel_assertions (
 );
 
     // Property 1: Reset Behavior Check
-    // When rst is high, busy and done must immediately deassert
+    // Synchronous reset: on the cycle after rst is sampled high, busy, done, and t_prob_out must be cleared.
     property p_reset_state;
         @(posedge clk)
-        rst |-> (!busy && !done && (t_prob_out == 16'h0000));
+        rst |=> (!busy && !done && (t_prob_out == 16'h0000));
     endproperty
     assert_reset_state: assert property (p_reset_state)
         else $error("[SVA FAIL] Reset failed to clear status flags and outputs!");
