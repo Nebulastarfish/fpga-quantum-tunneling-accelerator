@@ -59,8 +59,8 @@ module input_scaler (
                 err_range   <= 1'b0;
             end
 
-            // Assert valid when both error conditions are false
-            if ((e_in < v0_in) && (v0_in != 16'h0000) && (a_in != 16'h0000) && (mr_in != 16'h0000)) begin
+            // Assert valid when both error conditions are false (including V0 <= 20 eV max)
+            if ((e_in < v0_in) && (v0_in != 16'h0000) && (v0_in <= 16'h1400) && (a_in != 16'h0000) && (mr_in != 16'h0000)) begin
                 param_valid <= 1'b1;
                 v0_reg      <= v0_in;
                 e_reg       <= e_in;
