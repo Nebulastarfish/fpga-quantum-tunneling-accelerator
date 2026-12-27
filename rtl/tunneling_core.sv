@@ -67,16 +67,20 @@ module tunneling_core (
     assign sqrt_res_out = sqrt_val;
     assign xi_out       = xi_reg;
 
-    // Step 1 & 2: Delta E and Mass-Energy product
+    // Step 1 & 2: Delta E and Mass-Energy product (round-to-nearest UQ8.8)
     always_ff @(posedge clk) begin
         if (rst) begin
             delta_e_reg  <= 16'h0000;
             p_mult_reg   <= 32'd0;
             p_scaled_reg <= 16'h0000;
         end else if (calc_diff_en) begin
+            logic [31:0] p_mult_comb;
+            logic [31:0] p_round_comb;
+            p_mult_comb  = mr_val * (v0_val - e_val);
+            p_round_comb = (p_mult_comb + 32'd128) >> 8;
             delta_e_reg  <= v0_val - e_val;
-            p_mult_reg   <= mr_val * (v0_val - e_val);
-            p_scaled_reg <= (mr_val * (v0_val - e_val)) >> 8;
+            p_mult_reg   <= p_mult_comb;
+            p_scaled_reg <= (p_round_comb > 32'h0000_FFFF) ? 16'hFFFF : p_round_comb[15:0];
         end
     end
 
@@ -91,7 +95,7 @@ module tunneling_core (
         .sqrt_out (sqrt_val)
     );
 
-    // Step 4 & 5: Compute Tunneling Exponent xi = 2 * kappa * a
+    // Step 4 & 5: Compute Tunneling Exponent xi = 2 * kappa * a (round-to-nearest UQ8.8)
     always_ff @(posedge clk) begin
         if (rst) begin
             width_mult_reg   <= 32'd0;
@@ -99,10 +103,20 @@ module tunneling_core (
             xi_mult_reg      <= 32'd0;
             xi_reg           <= 16'h0000;
         end else if (calc_xi_en) begin
-            width_mult_reg   <= sqrt_val * a_val;
-            width_scaled_reg <= (sqrt_val * a_val) >> 8;
-            xi_mult_reg      <= ((sqrt_val * a_val) >> 8) * C0_PRIME_FIXED;
-            xi_reg           <= (((sqrt_val * a_val) >> 8) * C0_PRIME_FIXED) >> 8;
+            logic [31:0] w_mult_comb;
+            logic [31:0] w_round_comb;
+            logic [15:0] w_sat_comb;
+            logic [31:0] xi_mult_comb;
+            logic [31:0] xi_round_comb;
+            w_mult_comb   = sqrt_val * a_val;
+            w_round_comb  = (w_mult_comb + 32'd128) >> 8;
+            w_sat_comb    = (w_round_comb > 32'h0000_FFFF) ? 16'hFFFF : w_round_comb[15:0];
+            xi_mult_comb  = w_sat_comb * C0_PRIME_FIXED;
+            xi_round_comb = (xi_mult_comb + 32'd128) >> 8;
+            width_mult_reg   <= w_mult_comb;
+            width_scaled_reg <= w_sat_comb;
+            xi_mult_reg      <= xi_mult_comb;
+            xi_reg           <= (xi_round_comb > 32'h0000_FFFF) ? 16'hFFFF : xi_round_comb[15:0];
         end
     end
 
