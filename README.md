@@ -131,3 +131,39 @@ Baseline vs. Pipelined resource metrics are documented in `reports/synthesis_res
 - **Pass Rate:** 100% of testcases conform to protocol and numerical tolerances.
 - **Maximum Absolute Numerical Error:** $< 0.005$ across the entire supported tunneling domain.
 - **Protocol Assertions:** 6 concurrent SVA assertions verified with 0 failures.
+
+
+---
+
+## 5. Revision 4 Verification Summary (AMD Vivado 2025.2 XSim)
+
+All 6 RTL modules (`rtl/*.sv`) and the 5-file OOP SystemVerilog testbench (`tb/*.sv`) were verified in **AMD Vivado Simulator `xsim v2025.2`** (SW Build `6299465`):
+
+| Metric | Baseline (`qt_baseline_sim`) | Rev 4 (`qt_fixed_r4_sim`) |
+| :--- | ---: | ---: |
+| **Total Testcases** | 100 | **100** |
+| **Passed** | 6 (6%) | **100 (100%)** |
+| **Failed** | 94 | **0** |
+| **SVA Assertion Failures** | Reset FAIL @ `5 ns` | **0** |
+| **Mean Absolute Error (`e_mean`)** | `0.57544` | **`0.00169`** |
+| **Max Absolute Error (`e_max`)** | `0.99997` | **`0.01776`** |
+| **Acceptance Tolerance (`epsilon`)** | `0.0250` | `0.0250` |
+
+### Independent Exponential-Unit Sweep (`exp_approx.sv` Only)
+- Evaluated across all **4,096** representable `UQ8.8` inputs in `xi ∈ [0, 16)` against `math.exp(-xi)`:
+  - **Max absolute error:** **`0.006993`** (at `xi = 0.99609`)
+  - **Mean absolute error:** **`0.000121`**
+- *Note: This sweep characterizes the `exp_approx.sv` unit alone, not the full accelerator datapath.*
+
+### Reproducible Simulation Commands
+```powershell
+xvlog --sv -i tb rtl/input_scaler.sv rtl/sqrt_fixed.sv rtl/exp_approx.sv rtl/tunneling_core.sv rtl/controller_fsm.sv rtl/quantum_tunnel_top.sv tb/quantum_tunnel_tb.sv
+xelab quantum_tunnel_tb -s qt_fixed_r4_sim -debug typical
+xsim qt_fixed_r4_sim -runall
+```
+
+### Status & Limitations
+- **Simulation Verification:** **Passed (`100/100`, `0` SVA failures)** in Vivado 2025.2 XSim.
+- **Synthesis (Artix-7 `xc7a35tcsg324-1`):** **Pending** — the 7-Series / Artix-7 device support pack is not installed in the current Vivado 2025.2 environment (`ARTIX7 = 0`).
+- **Physical FPGA Hardware Validation:** **Pending** — no physical board has been programmed or tested.
+- **License:** MIT License (see [`LICENSE`](LICENSE)).
