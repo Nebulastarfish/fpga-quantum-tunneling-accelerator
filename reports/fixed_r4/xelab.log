@@ -1,0 +1,23 @@
+Vivado Simulator v2025.2
+Copyright 1986-2022 Xilinx, Inc. All Rights Reserved.
+Copyright 2022-2025 Advanced Micro Devices, Inc. All Rights Reserved.
+Running: G:/vivado1/2025.2/Vivado/bin/unwrapped/win64.o/xelab.exe quantum_tunnel_tb -s qt_fixed_r4_sim -debug typical -log C:\Users\mniha\OneDrive\EXPERIMENTS\04_ARCHIVE\STUDY_SEM_5\study_sem_5\micro projects of sem 5\HVL\quantum_tunneling_project\reports\fixed_r4\xelab.log 
+Multi-threading is on. Using 14 slave threads.
+Starting static elaboration
+Pass Through NonSizing Optimizer
+Completed static elaboration
+Starting simulation data flow analysis
+Completed simulation data flow analysis
+Time Resolution for simulation is 1ps
+Compiling package work.$unit_input_scaler_sv_649385166
+Compiling package std.std
+Compiling module work.quantum_tunnel_if_default
+Compiling module work.input_scaler
+Compiling module work.controller_fsm
+Compiling module work.sqrt_fixed
+Compiling module work.exp_approx
+Compiling module work.tunneling_core
+Compiling module work.quantum_tunnel_top
+Compiling module work.quantum_tunnel_assertions
+Compiling module work.quantum_tunnel_tb
+Built simulation snapshot qt_fixed_r4_sim
