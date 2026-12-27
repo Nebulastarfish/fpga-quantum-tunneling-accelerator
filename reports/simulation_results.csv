@@ -1,0 +1,51 @@
+Test_ID,Description,V0 (eV),E (eV),a (nm),m*,Python_Ref,RTL_Output,Abs_Error,Rel_Error (%),Status
+1,Nominal Si/SiO2 Gate Tunneling,3.20,2.20,1.00,0.500,0.000714,0.000717,0.000004,0.51%,PASS
+2,Thin Barrier High Transmission,2.50,2.00,0.40,0.260,0.228151,0.242126,0.013975,6.13%,PASS
+3,Deep Tunneling Attenuation,4.50,1.50,2.20,1.000,0.000000,0.000000,0.000000,N/A (Near Zero),PASS
+4,Near-Barrier Transmission (Small Gap),3.00,2.85,0.80,0.067,0.439660,0.551285,0.111625,25.39%,FAIL
+5,Light Electron Effective Mass (GaAs),1.80,1.20,1.20,0.067,0.084987,0.095428,0.010442,12.29%,PASS
+6,Heavy Effective Mass (Valence Hole),3.50,2.00,0.60,1.080,0.000400,0.000473,0.000073,18.35%,PASS
+7,Ultra-Thin Oxide Tunneling,3.10,2.50,0.30,0.400,0.221818,0.233566,0.011748,5.30%,PASS
+8,Moderate Barrier Mid Energy,4.00,2.00,1.00,0.260,0.000618,0.000610,0.000008,1.27%,PASS
+9,High Barrier Thick Barrier,5.00,1.00,1.80,0.500,0.000000,0.000000,0.000000,N/A (Near Zero),PASS
+10,Resonant Tunneling Diode Outer Barrier,2.00,1.50,0.70,0.067,0.269073,0.290649,0.021576,8.02%,PASS
+11,Flash Memory Floating Gate Injection,4.20,2.80,1.50,0.500,0.000003,0.000000,0.000003,N/A (Near Zero),PASS
+12,TFET Source-to-Channel Direct Tunneling,1.50,1.10,0.90,0.120,0.132606,0.184204,0.051598,38.91%,FAIL
+13,Boundary: Minimum Physical Width (0.2 nm),3.00,2.00,0.20,1.000,0.128829,0.130142,0.001313,1.02%,PASS
+14,Boundary: Maximum Rated Barrier (8.0 eV),8.00,4.00,1.00,1.000,0.000000,0.000000,0.000000,N/A (Near Zero),PASS
+15,Boundary: Very Small Energy Gap (0.05 eV),3.00,2.95,1.00,1.000,0.101150,0.102615,0.001465,1.45%,PASS
+16,Negative Test: E == V0 (Invalid Classical Transition),3.00,3.00,1.00,1.000,0.000000,0.000000,0.000000,N/A (Near Zero),PASS
+17,Negative Test: E > V0 (Above Barrier Classical Transport),3.00,3.80,1.00,1.000,0.000000,0.000000,0.000000,N/A (Near Zero),PASS
+18,Negative Test: Zero Barrier Height,0.00,1.00,1.00,1.000,0.000000,0.000000,0.000000,N/A (Near Zero),PASS
+19,Deep Sub-threshold Leakage in FinFET,3.50,1.20,1.60,0.260,0.000003,0.000000,0.000003,N/A (Near Zero),PASS
+20,Typical High-k Gate Dielectric (HfO2),2.80,2.10,1.10,0.220,0.011998,0.012909,0.000911,7.60%,PASS
+21,Randomized Scenario #21,5.43,4.15,1.66,0.500,0.000001,0.000000,0.000001,N/A (Near Zero),PASS
+22,Randomized Scenario #22,5.61,2.68,0.86,0.120,0.005380,0.005737,0.000357,6.64%,PASS
+23,Randomized Scenario #23,4.68,3.82,2.00,0.500,0.000001,0.000000,0.000001,N/A (Near Zero),PASS
+24,Randomized Scenario #24,1.91,1.72,1.42,0.067,0.193667,0.226395,0.032727,16.90%,FAIL
+25,Randomized Scenario #25,3.57,0.31,0.71,0.400,0.000247,0.000259,0.000013,5.16%,PASS
+26,Randomized Scenario #26,5.59,4.25,1.81,0.500,0.000000,0.000000,0.000000,N/A (Near Zero),PASS
+27,Randomized Scenario #27,5.29,3.76,1.07,0.120,0.009116,0.010330,0.001214,13.32%,PASS
+28,Randomized Scenario #28,2.72,0.29,0.30,0.400,0.048289,0.049774,0.001486,3.08%,PASS
+29,Randomized Scenario #29,5.06,2.96,1.82,0.400,0.000000,0.000000,0.000000,N/A (Near Zero),PASS
+30,Randomized Scenario #30,4.13,1.80,0.74,0.500,0.000279,0.000290,0.000011,3.88%,PASS
+31,Randomized Scenario #31,4.29,3.48,1.26,1.000,0.000009,0.000000,0.000009,N/A (Near Zero),PASS
+32,Randomized Scenario #32,1.81,1.31,2.23,1.000,0.000000,0.000000,0.000000,N/A (Near Zero),PASS
+33,Randomized Scenario #33,2.04,1.91,0.80,1.000,0.052053,0.068649,0.016596,31.88%,PASS
+34,Randomized Scenario #34,2.17,1.65,1.83,1.000,0.000001,0.000000,0.000001,N/A (Near Zero),PASS
+35,Randomized Scenario #35,4.83,4.00,0.72,0.260,0.032481,0.035110,0.002629,8.10%,PASS
+36,Randomized Scenario #36,4.94,3.66,0.70,0.400,0.005904,0.006210,0.000307,5.19%,PASS
+37,Randomized Scenario #37,5.04,3.79,2.10,0.500,0.000000,0.000000,0.000000,N/A (Near Zero),PASS
+38,Randomized Scenario #38,2.60,0.11,1.40,1.000,0.000000,0.000000,0.000000,N/A (Near Zero),PASS
+39,Randomized Scenario #39,3.70,1.36,2.10,0.120,0.000011,0.000000,0.000011,N/A (Near Zero),PASS
+40,Randomized Scenario #40,3.73,1.48,1.20,0.260,0.000082,0.000076,0.000006,N/A (Near Zero),PASS
+41,Randomized Scenario #41,5.11,4.66,2.22,0.400,0.000064,0.000076,0.000012,N/A (Near Zero),PASS
+42,Randomized Scenario #42,1.99,1.17,2.07,0.067,0.006933,0.009857,0.002924,42.18%,PASS
+43,Randomized Scenario #43,2.68,0.55,0.82,0.120,0.014296,0.015015,0.000719,5.03%,PASS
+44,Randomized Scenario #44,5.87,4.17,1.83,0.800,0.000000,0.000000,0.000000,N/A (Near Zero),PASS
+45,Randomized Scenario #45,3.82,2.82,1.52,1.000,0.000000,0.000000,0.000000,N/A (Near Zero),PASS
+46,Randomized Scenario #46,4.50,2.15,2.25,0.260,0.000000,0.000000,0.000000,N/A (Near Zero),PASS
+47,Randomized Scenario #47,4.73,2.11,0.81,0.120,0.009527,0.010330,0.000804,8.43%,PASS
+48,Randomized Scenario #48,2.44,1.60,0.80,0.500,0.004931,0.005112,0.000181,3.67%,PASS
+49,Randomized Scenario #49,5.24,4.85,1.00,0.400,0.017475,0.024918,0.007442,42.59%,PASS
+50,Randomized Scenario #50,4.87,4.57,1.92,1.000,0.000021,0.000015,0.000006,N/A (Near Zero),PASS
