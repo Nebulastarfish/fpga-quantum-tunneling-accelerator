@@ -1,0 +1,204 @@
+#-----------------------------------------------------------
+# xsim v2025.2 (64-bit)
+# SW Build 6299465 on Fri Nov 14 19:35:11 GMT 2025
+# IP Build 6300035 on Fri Nov 14 10:48:45 MST 2025
+# SharedData Build 6298862 on Thu Nov 13 04:50:51 MST 2025
+# Start of session at: Sun Dec 27 18:17:35 2026
+# Process ID         : 28376
+# Current directory  : C:/Users/mniha/OneDrive/EXPERIMENTS/04_ARCHIVE/STUDY_SEM_5/study_sem_5/micro projects of sem 5/HVL/quantum_tunneling_project/reports/baseline
+# Command line       : xsim.exe -log C:\Users\mniha\OneDrive\EXPERIMENTS\04_ARCHIVE\STUDY_SEM_5\study_sem_5\micro projects of sem 5\HVL\quantum_tunneling_project\reports\baseline\xsim.log -mode tcl -source {xsim.dir/qt_baseline_sim/xsim_script.tcl}
+# Log file           : C:/Users/mniha/OneDrive/EXPERIMENTS/04_ARCHIVE/STUDY_SEM_5/study_sem_5/micro projects of sem 5/HVL/quantum_tunneling_project/reports/baseline/xsim.log
+# Journal file       : C:/Users/mniha/OneDrive/EXPERIMENTS/04_ARCHIVE/STUDY_SEM_5/study_sem_5/micro projects of sem 5/HVL/quantum_tunneling_project/reports/baseline\xsim.jou
+# Running On         : Nihar
+# Platform           : Windows Server 2016 or Windows 10
+# Operating System   : 26200
+# Processor Detail   : 12th Gen Intel(R) Core(TM) i5-12500H
+# CPU Frequency      : 3110 MHz
+# CPU Physical cores : 12
+# CPU Logical cores  : 16
+# Host memory        : 16855 MB
+# Swap memory        : 25769 MB
+# Total Virtual      : 42625 MB
+# Available Virtual  : 19490 MB
+#-----------------------------------------------------------
+source xsim.dir/qt_baseline_sim/xsim_script.tcl
+# xsim {qt_baseline_sim} -autoloadwcfg -runall
+Time resolution is 1 ps
+run -all
+
+Time: 5 ns Started: 5 ns Scope: /quantum_tunnel_tb/u_sva File: C:/Users/mniha/OneDrive/EXPERIMENTS/04_ARCHIVE/STUDY_SEM_5/study_sem_5/micro projects of sem 5/HVL/quantum_tunneling_project/tb/quantum_tunnel_assertions.sv Line:37
+Error: [SVA FAIL] Reset failed to clear status flags and outputs!
+Time: 5 ns  Iteration: 3  Process: /quantum_tunnel_tb/u_sva//quantum_tunnel_tb/u_sva  Scope: quantum_tunnel_tb.u_sva  File: C:/Users/mniha/OneDrive/EXPERIMENTS/04_ARCHIVE/STUDY_SEM_5/study_sem_5/micro projects of sem 5/HVL/quantum_tunneling_project/tb/quantum_tunnel_assertions.sv Line: 38
+------------------------------------------------------------------------------------------
+Starting SystemVerilog OOP Verification for Quantum Tunneling Accelerator...
+Simulation Snapshot: AMD Xilinx Vivado XSim / SystemVerilog IEEE Std 1800-2017
+Number of Randomized Transactions to Evaluate: 100
+------------------------------------------------------------------------------------------
+WARNING: File: C:/Users/mniha/OneDrive/EXPERIMENTS/04_ARCHIVE/STUDY_SEM_5/study_sem_5/micro projects of sem 5/HVL/quantum_tunneling_project/tb/quantum_tunnel_test.sv Line: 149 : randomize failed to meet constraint.
+Randomization failed for bound_pkt
+WARNING: File: C:/Users/mniha/OneDrive/EXPERIMENTS/04_ARCHIVE/STUDY_SEM_5/study_sem_5/micro projects of sem 5/HVL/quantum_tunneling_project/tb/quantum_tunnel_test.sv Line: 145 : randomize failed to meet constraint.
+Randomization failed for inv_pkt
+WARNING: File: C:/Users/mniha/OneDrive/EXPERIMENTS/04_ARCHIVE/STUDY_SEM_5/study_sem_5/micro projects of sem 5/HVL/quantum_tunneling_project/tb/quantum_tunnel_test.sv Line: 145 : randomize failed to meet constraint.
+Randomization failed for inv_pkt
+WARNING: File: C:/Users/mniha/OneDrive/EXPERIMENTS/04_ARCHIVE/STUDY_SEM_5/study_sem_5/micro projects of sem 5/HVL/quantum_tunneling_project/tb/quantum_tunnel_test.sv Line: 149 : randomize failed to meet constraint.
+Randomization failed for bound_pkt
+WARNING: File: C:/Users/mniha/OneDrive/EXPERIMENTS/04_ARCHIVE/STUDY_SEM_5/study_sem_5/micro projects of sem 5/HVL/quantum_tunneling_project/tb/quantum_tunnel_test.sv Line: 149 : randomize failed to meet constraint.
+Randomization failed for bound_pkt
+WARNING: File: C:/Users/mniha/OneDrive/EXPERIMENTS/04_ARCHIVE/STUDY_SEM_5/study_sem_5/micro projects of sem 5/HVL/quantum_tunneling_project/tb/quantum_tunnel_test.sv Line: 145 : randomize failed to meet constraint.
+Randomization failed for inv_pkt
+WARNING: File: C:/Users/mniha/OneDrive/EXPERIMENTS/04_ARCHIVE/STUDY_SEM_5/study_sem_5/micro projects of sem 5/HVL/quantum_tunneling_project/tb/quantum_tunnel_test.sv Line: 145 : randomize failed to meet constraint.
+Randomization failed for inv_pkt
+WARNING: File: C:/Users/mniha/OneDrive/EXPERIMENTS/04_ARCHIVE/STUDY_SEM_5/study_sem_5/micro projects of sem 5/HVL/quantum_tunneling_project/tb/quantum_tunnel_test.sv Line: 145 : randomize failed to meet constraint.
+Randomization failed for inv_pkt
+WARNING: File: C:/Users/mniha/OneDrive/EXPERIMENTS/04_ARCHIVE/STUDY_SEM_5/study_sem_5/micro projects of sem 5/HVL/quantum_tunneling_project/tb/quantum_tunnel_test.sv Line: 145 : randomize failed to meet constraint.
+Randomization failed for inv_pkt
+WARNING: File: C:/Users/mniha/OneDrive/EXPERIMENTS/04_ARCHIVE/STUDY_SEM_5/study_sem_5/micro projects of sem 5/HVL/quantum_tunneling_project/tb/quantum_tunnel_test.sv Line: 145 : randomize failed to meet constraint.
+Randomization failed for inv_pkt
+WARNING: File: C:/Users/mniha/OneDrive/EXPERIMENTS/04_ARCHIVE/STUDY_SEM_5/study_sem_5/micro projects of sem 5/HVL/quantum_tunneling_project/tb/quantum_tunnel_test.sv Line: 145 : randomize failed to meet constraint.
+Randomization failed for inv_pkt
+WARNING: File: C:/Users/mniha/OneDrive/EXPERIMENTS/04_ARCHIVE/STUDY_SEM_5/study_sem_5/micro projects of sem 5/HVL/quantum_tunneling_project/tb/quantum_tunnel_test.sv Line: 149 : randomize failed to meet constraint.
+Randomization failed for bound_pkt
+WARNING: File: C:/Users/mniha/OneDrive/EXPERIMENTS/04_ARCHIVE/STUDY_SEM_5/study_sem_5/micro projects of sem 5/HVL/quantum_tunneling_project/tb/quantum_tunnel_test.sv Line: 145 : randomize failed to meet constraint.
+Randomization failed for inv_pkt
+ERROR [TC #01]: Numerical Error Exceeded Tolerance! Ref=0.00000 RTL=0.00000 AbsErr=0.00000 (Tol=0.0250)
+ERROR [TC #02]: Numerical Error Exceeded Tolerance! Ref=0.00105 RTL=0.51981 AbsErr=0.51876 (Tol=0.0250)
+ERROR [TC #03]: Numerical Error Exceeded Tolerance! Ref=0.00000 RTL=0.99997 AbsErr=0.99997 (Tol=0.0250)
+ERROR [TC #04]: Numerical Error Exceeded Tolerance! Ref=0.00000 RTL=0.55002 AbsErr=0.55002 (Tol=0.0250)
+[TC #05 PASS] Type=INVALID_ENERGY | V0=133.04eV E=197.21eV | Action=ERROR_TRAPPED (err=1, status=0x8)
+
+Time: 705 ns Started: 585 ns Scope: /quantum_tunnel_tb/u_sva File: C:/Users/mniha/OneDrive/EXPERIMENTS/04_ARCHIVE/STUDY_SEM_5/study_sem_5/micro projects of sem 5/HVL/quantum_tunneling_project/tb/quantum_tunnel_assertions.sv Line:64
+Error: [SVA FAIL] Controller failed to flag error for classical above-barrier transport (E >= V0)!
+Time: 705 ns  Iteration: 2  Process: /quantum_tunnel_tb/u_sva//quantum_tunnel_tb/u_sva  Scope: quantum_tunnel_tb.u_sva  File: C:/Users/mniha/OneDrive/EXPERIMENTS/04_ARCHIVE/STUDY_SEM_5/study_sem_5/micro projects of sem 5/HVL/quantum_tunneling_project/tb/quantum_tunnel_assertions.sv Line: 65
+ERROR [TC #06]: Numerical Error Exceeded Tolerance! Ref=0.00501 RTL=0.78711 AbsErr=0.78210 (Tol=0.0250)
+ERROR [TC #07]: Numerical Error Exceeded Tolerance! Ref=0.56020 RTL=0.65817 AbsErr=0.09797 (Tol=0.0250)
+ERROR [TC #08]: Numerical Error Exceeded Tolerance! Ref=0.09541 RTL=0.73096 AbsErr=0.63555 (Tol=0.0250)
+ERROR [TC #09]: Numerical Error Exceeded Tolerance! Ref=0.00000 RTL=0.92130 AbsErr=0.92130 (Tol=0.0250)
+ERROR [TC #10]: Numerical Error Exceeded Tolerance! Ref=0.00169 RTL=0.79007 AbsErr=0.78838 (Tol=0.0250)
+ERROR [TC #11]: Numerical Error Exceeded Tolerance! Ref=0.40950 RTL=0.51279 AbsErr=0.10329 (Tol=0.0250)
+ERROR [TC #12]: Numerical Error Exceeded Tolerance! Ref=0.00000 RTL=0.99606 AbsErr=0.99606 (Tol=0.0250)
+ERROR [TC #13]: Numerical Error Exceeded Tolerance! Ref=0.00012 RTL=0.99606 AbsErr=0.99594 (Tol=0.0250)
+ERROR [TC #14]: Numerical Error Exceeded Tolerance! Ref=0.31520 RTL=0.52060 AbsErr=0.20540 (Tol=0.0250)
+ERROR [TC #15]: Numerical Error Exceeded Tolerance! Ref=0.00000 RTL=0.78711 AbsErr=0.78711 (Tol=0.0250)
+ERROR [TC #16]: Numerical Error Exceeded Tolerance! Ref=0.00000 RTL=0.95792 AbsErr=0.95792 (Tol=0.0250)
+ERROR [TC #17]: Numerical Error Exceeded Tolerance! Ref=0.00000 RTL=0.82059 AbsErr=0.82059 (Tol=0.0250)
+ERROR [TC #18]: Numerical Error Exceeded Tolerance! Ref=0.00009 RTL=0.75546 AbsErr=0.75537 (Tol=0.0250)
+ERROR [TC #19]: Numerical Error Exceeded Tolerance! Ref=0.47100 RTL=0.53952 AbsErr=0.06852 (Tol=0.0250)
+ERROR [TC #20]: Numerical Error Exceeded Tolerance! Ref=0.06347 RTL=0.53952 AbsErr=0.47605 (Tol=0.0250)
+ERROR [TC #21]: Numerical Error Exceeded Tolerance! Ref=0.11408 RTL=0.85263 AbsErr=0.73855 (Tol=0.0250)
+ERROR [TC #22]: Numerical Error Exceeded Tolerance! Ref=0.06161 RTL=0.52930 AbsErr=0.46769 (Tol=0.0250)
+
+Time: 3475 ns Started: 3355 ns Scope: /quantum_tunnel_tb/u_sva File: C:/Users/mniha/OneDrive/EXPERIMENTS/04_ARCHIVE/STUDY_SEM_5/study_sem_5/micro projects of sem 5/HVL/quantum_tunneling_project/tb/quantum_tunnel_assertions.sv Line:64
+Error: [SVA FAIL] Controller failed to flag error for classical above-barrier transport (E >= V0)!
+Time: 3475 ns  Iteration: 2  Process: /quantum_tunnel_tb/u_sva//quantum_tunnel_tb/u_sva  Scope: quantum_tunnel_tb.u_sva  File: C:/Users/mniha/OneDrive/EXPERIMENTS/04_ARCHIVE/STUDY_SEM_5/study_sem_5/micro projects of sem 5/HVL/quantum_tunneling_project/tb/quantum_tunnel_assertions.sv Line: 65
+ERROR [TC #24]: Numerical Error Exceeded Tolerance! Ref=0.24450 RTL=0.70517 AbsErr=0.46067 (Tol=0.0250)
+ERROR [TC #25]: Numerical Error Exceeded Tolerance! Ref=0.00005 RTL=0.50272 AbsErr=0.50267 (Tol=0.0250)
+ERROR [TC #26]: Numerical Error Exceeded Tolerance! Ref=0.00056 RTL=0.67856 AbsErr=0.67799 (Tol=0.0250)
+ERROR [TC #27]: Numerical Error Exceeded Tolerance! Ref=0.00000 RTL=0.70267 AbsErr=0.70267 (Tol=0.0250)
+ERROR [TC #28]: Numerical Error Exceeded Tolerance! Ref=0.16922 RTL=0.53952 AbsErr=0.37030 (Tol=0.0250)
+ERROR [TC #29]: Numerical Error Exceeded Tolerance! Ref=0.02423 RTL=0.55127 AbsErr=0.52704 (Tol=0.0250)
+ERROR [TC #30]: Numerical Error Exceeded Tolerance! Ref=0.00000 RTL=0.63290 AbsErr=0.63290 (Tol=0.0250)
+ERROR [TC #31]: Numerical Error Exceeded Tolerance! Ref=0.11382 RTL=0.85263 AbsErr=0.73881 (Tol=0.0250)
+ERROR [TC #32]: Numerical Error Exceeded Tolerance! Ref=0.44316 RTL=0.52060 AbsErr=0.07744 (Tol=0.0250)
+ERROR [TC #33]: Numerical Error Exceeded Tolerance! Ref=0.00000 RTL=0.51981 AbsErr=0.51981 (Tol=0.0250)
+ERROR [TC #34]: Numerical Error Exceeded Tolerance! Ref=0.00000 RTL=0.59738 AbsErr=0.59738 (Tol=0.0250)
+ERROR [TC #35]: Numerical Error Exceeded Tolerance! Ref=0.00000 RTL=0.59738 AbsErr=0.59738 (Tol=0.0250)
+
+Time: 5335 ns Started: 5215 ns Scope: /quantum_tunnel_tb/u_sva File: C:/Users/mniha/OneDrive/EXPERIMENTS/04_ARCHIVE/STUDY_SEM_5/study_sem_5/micro projects of sem 5/HVL/quantum_tunneling_project/tb/quantum_tunnel_assertions.sv Line:64
+Error: [SVA FAIL] Controller failed to flag error for classical above-barrier transport (E >= V0)!
+Time: 5335 ns  Iteration: 2  Process: /quantum_tunnel_tb/u_sva//quantum_tunnel_tb/u_sva  Scope: quantum_tunnel_tb.u_sva  File: C:/Users/mniha/OneDrive/EXPERIMENTS/04_ARCHIVE/STUDY_SEM_5/study_sem_5/micro projects of sem 5/HVL/quantum_tunneling_project/tb/quantum_tunnel_assertions.sv Line: 65
+ERROR [TC #37]: Numerical Error Exceeded Tolerance! Ref=0.10189 RTL=0.75827 AbsErr=0.65638 (Tol=0.0250)
+ERROR [TC #38]: Numerical Error Exceeded Tolerance! Ref=0.02390 RTL=0.65598 AbsErr=0.63208 (Tol=0.0250)
+ERROR [TC #39]: Numerical Error Exceeded Tolerance! Ref=0.09163 RTL=0.73096 AbsErr=0.63933 (Tol=0.0250)
+ERROR [TC #40]: Numerical Error Exceeded Tolerance! Ref=0.00000 RTL=0.92130 AbsErr=0.92130 (Tol=0.0250)
+ERROR [TC #41]: Numerical Error Exceeded Tolerance! Ref=0.00000 RTL=0.88620 AbsErr=0.88620 (Tol=0.0250)
+ERROR [TC #42]: Numerical Error Exceeded Tolerance! Ref=0.09602 RTL=0.73096 AbsErr=0.63493 (Tol=0.0250)
+ERROR [TC #43]: Numerical Error Exceeded Tolerance! Ref=0.00000 RTL=0.82059 AbsErr=0.82059 (Tol=0.0250)
+ERROR [TC #44]: Numerical Error Exceeded Tolerance! Ref=0.40048 RTL=0.50729 AbsErr=0.10681 (Tol=0.0250)
+ERROR [TC #45]: Numerical Error Exceeded Tolerance! Ref=0.19863 RTL=0.59738 AbsErr=0.39875 (Tol=0.0250)
+ERROR [TC #46]: Numerical Error Exceeded Tolerance! Ref=0.29743 RTL=0.85263 AbsErr=0.55520 (Tol=0.0250)
+ERROR [TC #47]: Numerical Error Exceeded Tolerance! Ref=0.58456 RTL=0.63696 AbsErr=0.05240 (Tol=0.0250)
+ERROR [TC #48]: Numerical Error Exceeded Tolerance! Ref=0.32375 RTL=0.88965 AbsErr=0.56589 (Tol=0.0250)
+ERROR [TC #49]: Numerical Error Exceeded Tolerance! Ref=0.00000 RTL=0.99606 AbsErr=0.99606 (Tol=0.0250)
+ERROR [TC #50]: Numerical Error Exceeded Tolerance! Ref=0.09903 RTL=0.75827 AbsErr=0.65924 (Tol=0.0250)
+ERROR [TC #51]: Numerical Error Exceeded Tolerance! Ref=0.00000 RTL=0.55127 AbsErr=0.55127 (Tol=0.0250)
+ERROR [TC #52]: Numerical Error Exceeded Tolerance! Ref=0.35712 RTL=0.99997 AbsErr=0.64285 (Tol=0.0250)
+
+Time: 7945 ns Started: 7825 ns Scope: /quantum_tunnel_tb/u_sva File: C:/Users/mniha/OneDrive/EXPERIMENTS/04_ARCHIVE/STUDY_SEM_5/study_sem_5/micro projects of sem 5/HVL/quantum_tunneling_project/tb/quantum_tunnel_assertions.sv Line:64
+Error: [SVA FAIL] Controller failed to flag error for classical above-barrier transport (E >= V0)!
+Time: 7945 ns  Iteration: 2  Process: /quantum_tunnel_tb/u_sva//quantum_tunnel_tb/u_sva  Scope: quantum_tunnel_tb.u_sva  File: C:/Users/mniha/OneDrive/EXPERIMENTS/04_ARCHIVE/STUDY_SEM_5/study_sem_5/micro projects of sem 5/HVL/quantum_tunneling_project/tb/quantum_tunnel_assertions.sv Line: 65
+ERROR [TC #54]: Numerical Error Exceeded Tolerance! Ref=0.00714 RTL=0.51279 AbsErr=0.50565 (Tol=0.0250)
+ERROR [TC #55]: Numerical Error Exceeded Tolerance! Ref=0.03836 RTL=0.79007 AbsErr=0.75171 (Tol=0.0250)
+ERROR [TC #56]: Numerical Error Exceeded Tolerance! Ref=0.00000 RTL=0.79007 AbsErr=0.79007 (Tol=0.0250)
+ERROR [TC #57]: Numerical Error Exceeded Tolerance! Ref=0.00000 RTL=0.57935 AbsErr=0.57935 (Tol=0.0250)
+ERROR [TC #58]: Numerical Error Exceeded Tolerance! Ref=0.00000 RTL=0.63492 AbsErr=0.63492 (Tol=0.0250)
+ERROR [TC #59]: Numerical Error Exceeded Tolerance! Ref=0.00003 RTL=0.50073 AbsErr=0.50070 (Tol=0.0250)
+ERROR [TC #60]: Numerical Error Exceeded Tolerance! Ref=0.00000 RTL=0.51981 AbsErr=0.51981 (Tol=0.0250)
+ERROR [TC #61]: Numerical Error Exceeded Tolerance! Ref=0.07726 RTL=0.61539 AbsErr=0.53813 (Tol=0.0250)
+ERROR [TC #62]: Numerical Error Exceeded Tolerance! Ref=0.00000 RTL=0.61539 AbsErr=0.61539 (Tol=0.0250)
+ERROR [TC #63]: Numerical Error Exceeded Tolerance! Ref=0.00000 RTL=0.00000 AbsErr=0.00000 (Tol=0.0250)
+ERROR [TC #64]: Numerical Error Exceeded Tolerance! Ref=0.25573 RTL=0.76108 AbsErr=0.50534 (Tol=0.0250)
+ERROR [TC #65]: Numerical Error Exceeded Tolerance! Ref=0.15300 RTL=0.51279 AbsErr=0.35979 (Tol=0.0250)
+ERROR [TC #66]: Numerical Error Exceeded Tolerance! Ref=0.11583 RTL=0.88620 AbsErr=0.77037 (Tol=0.0250)
+ERROR [TC #67]: Numerical Error Exceeded Tolerance! Ref=0.01383 RTL=0.61539 AbsErr=0.60156 (Tol=0.0250)
+ERROR [TC #68]: Numerical Error Exceeded Tolerance! Ref=0.15976 RTL=0.51981 AbsErr=0.36005 (Tol=0.0250)
+
+Time: 10175 ns Started: 10055 ns Scope: /quantum_tunnel_tb/u_sva File: C:/Users/mniha/OneDrive/EXPERIMENTS/04_ARCHIVE/STUDY_SEM_5/study_sem_5/micro projects of sem 5/HVL/quantum_tunneling_project/tb/quantum_tunnel_assertions.sv Line:64
+Error: [SVA FAIL] Controller failed to flag error for classical above-barrier transport (E >= V0)!
+Time: 10175 ns  Iteration: 2  Process: /quantum_tunnel_tb/u_sva//quantum_tunnel_tb/u_sva  Scope: quantum_tunnel_tb.u_sva  File: C:/Users/mniha/OneDrive/EXPERIMENTS/04_ARCHIVE/STUDY_SEM_5/study_sem_5/micro projects of sem 5/HVL/quantum_tunneling_project/tb/quantum_tunnel_assertions.sv Line: 65
+ERROR [TC #70]: Numerical Error Exceeded Tolerance! Ref=0.00003 RTL=0.88965 AbsErr=0.88962 (Tol=0.0250)
+ERROR [TC #72]: Numerical Error Exceeded Tolerance! Ref=0.07603 RTL=0.61539 AbsErr=0.53935 (Tol=0.0250)
+ERROR [TC #73]: Numerical Error Exceeded Tolerance! Ref=0.00000 RTL=0.61539 AbsErr=0.61539 (Tol=0.0250)
+ERROR [TC #74]: Numerical Error Exceeded Tolerance! Ref=0.00000 RTL=0.61539 AbsErr=0.61539 (Tol=0.0250)
+ERROR [TC #75]: Numerical Error Exceeded Tolerance! Ref=0.23247 RTL=0.68091 AbsErr=0.44844 (Tol=0.0250)
+ERROR [TC #76]: Numerical Error Exceeded Tolerance! Ref=0.00000 RTL=0.61539 AbsErr=0.61539 (Tol=0.0250)
+ERROR [TC #77]: Numerical Error Exceeded Tolerance! Ref=0.29986 RTL=0.85263 AbsErr=0.55277 (Tol=0.0250)
+ERROR [TC #78]: Numerical Error Exceeded Tolerance! Ref=0.00009 RTL=0.75546 AbsErr=0.75537 (Tol=0.0250)
+ERROR [TC #79]: Numerical Error Exceeded Tolerance! Ref=0.02862 RTL=0.63492 AbsErr=0.60630 (Tol=0.0250)
+ERROR [TC #80]: Numerical Error Exceeded Tolerance! Ref=0.43646 RTL=0.52060 AbsErr=0.08414 (Tol=0.0250)
+ERROR [TC #81]: Numerical Error Exceeded Tolerance! Ref=0.00000 RTL=0.78711 AbsErr=0.78711 (Tol=0.0250)
+ERROR [TC #82]: Numerical Error Exceeded Tolerance! Ref=0.01353 RTL=0.92130 AbsErr=0.90777 (Tol=0.0250)
+ERROR [TC #83]: Numerical Error Exceeded Tolerance! Ref=0.00000 RTL=0.92130 AbsErr=0.92130 (Tol=0.0250)
+ERROR [TC #84]: Numerical Error Exceeded Tolerance! Ref=0.00035 RTL=0.52835 AbsErr=0.52800 (Tol=0.0250)
+ERROR [TC #85]: Numerical Error Exceeded Tolerance! Ref=0.00000 RTL=0.92490 AbsErr=0.92490 (Tol=0.0250)
+ERROR [TC #86]: Numerical Error Exceeded Tolerance! Ref=0.00000 RTL=0.65817 AbsErr=0.65817 (Tol=0.0250)
+ERROR [TC #87]: Numerical Error Exceeded Tolerance! Ref=0.00000 RTL=0.50073 AbsErr=0.50073 (Tol=0.0250)
+ERROR [TC #88]: Numerical Error Exceeded Tolerance! Ref=0.11779 RTL=0.88620 AbsErr=0.76841 (Tol=0.0250)
+ERROR [TC #89]: Numerical Error Exceeded Tolerance! Ref=0.00759 RTL=0.51981 AbsErr=0.51222 (Tol=0.0250)
+ERROR [TC #90]: Numerical Error Exceeded Tolerance! Ref=0.00000 RTL=0.51981 AbsErr=0.51981 (Tol=0.0250)
+ERROR [TC #91]: Numerical Error Exceeded Tolerance! Ref=0.70349 RTL=0.79007 AbsErr=0.08658 (Tol=0.0250)
+ERROR [TC #92]: Numerical Error Exceeded Tolerance! Ref=0.44387 RTL=0.52060 AbsErr=0.07673 (Tol=0.0250)
+ERROR [TC #93]: Numerical Error Exceeded Tolerance! Ref=0.00000 RTL=0.52744 AbsErr=0.52744 (Tol=0.0250)
+ERROR [TC #94]: Numerical Error Exceeded Tolerance! Ref=0.28083 RTL=0.79007 AbsErr=0.50924 (Tol=0.0250)
+ERROR [TC #95]: Numerical Error Exceeded Tolerance! Ref=0.00254 RTL=0.50684 AbsErr=0.50430 (Tol=0.0250)
+ERROR [TC #96]: Numerical Error Exceeded Tolerance! Ref=0.00765 RTL=0.51279 AbsErr=0.50513 (Tol=0.0250)
+ERROR [TC #97]: Numerical Error Exceeded Tolerance! Ref=0.05967 RTL=0.51981 AbsErr=0.46014 (Tol=0.0250)
+ERROR [TC #98]: Numerical Error Exceeded Tolerance! Ref=0.00000 RTL=0.52060 AbsErr=0.52060 (Tol=0.0250)
+ERROR [TC #99]: Numerical Error Exceeded Tolerance! Ref=0.11775 RTL=0.92490 AbsErr=0.80714 (Tol=0.0250)
+ERROR [TC #100]: Numerical Error Exceeded Tolerance! Ref=0.00000 RTL=0.51981 AbsErr=0.51981 (Tol=0.0250)
+
+==========================================================================================
+  QUANTUM TUNNELING ACCELERATOR - VERIFICATION & NUMERICAL ACCURACY SUMMARY
+==========================================================================================
+  Testcase Distribution Breakdown :
+    Nominal Tunneling Scenarios       : 19
+    Thin Barrier High-Transmission    : 38
+    Thick Barrier Deep-Tunneling      : 37
+    Invalid Energy Negative Tests     : 6
+    Boundary & Extreme Physical Cases : 0
+------------------------------------------------------------------------------------------
+  Numerical Error Evaluation (vs. Double-Precision Floating-Point Model) :
+    Permitted Tolerance (Epsilon)     : 0.0250 (2.50% full-scale)
+    Maximum Absolute Error (e_max)    : 0.99997
+    Mean Absolute Error (e_mean)      : 0.57544
+------------------------------------------------------------------------------------------
+  FINAL VERIFICATION SCOREBOARD RESULTS :
+    TOTAL TESTCASES EVALUATED         : 100
+    TESTCASES PASSED                  : 6
+    TESTCASES FAILED                  : 94
+==========================================================================================
+Verification Complete. $finish called at time : 14625000
+$finish called at time : 14625 ns : File "C:/Users/mniha/OneDrive/EXPERIMENTS/04_ARCHIVE/STUDY_SEM_5/study_sem_5/micro projects of sem 5/HVL/quantum_tunneling_project/tb/quantum_tunnel_tb.sv" Line 107
+run: Time (s): cpu = 00:00:00 ; elapsed = 00:01:01 . Memory (MB): peak = 228.539 ; gain = 0.000
+exit
+INFO: xsimkernel Simulation Memory Usage: 17824 KB (Peak: 17824 KB), Simulation CPU Usage: 59531 ms
+INFO: [Common 17-206] Exiting xsim at Sun Dec 27 18:18:38 2026...
