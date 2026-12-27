@@ -1,0 +1,26 @@
+# Vivado / XSim generated artifacts
+xsim.dir/
+*.wdb
+*.jou
+*.str
+*.pb
+*.backup.log
+*.backup.jou
+.Xil/
+webtalk*
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Local-only snapshots / backups
+reports/release_candidate/backup_r4/
+reports/baseline/original_backup/
+reports/fixed_r3/backup_rtl/
+
+# OS / editor clutter
+.DS_Store
+Thumbs.db
+*.tmp
